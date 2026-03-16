@@ -1,0 +1,56 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; display: flex; flex-direction: column; align-items: center; background-color: white; padding: 20px; background-image: linear-gradient(rgb(255, 255, 255));}
+ table {
+            border-collapse: collapse;
+            table-layout: fixed;
+            width: 1180px;
+            margin-bottom: 40px;
+        }
+
+
+        td {
+            width: 80px;
+            height: 80px;
+            border: 1px solid #333;
+            text-align: center;
+            font-size: 15px;
+            padding: px;
+            box-sizing: border-box;
+        }
+       
+        .empty { border: none; }
+
+
+        .simbolo { font-size: 16px; font-weight: bold; display: block; }
+        .numero { font-size: 10px; display: block; text-align: left; font-weight: normal; }
+
+
+       
+        .nao-metal { background-color: #ffffff; }
+        .gas-nobre { background-color: #008031; }
+        .alcalino { background-color: #003b00; }
+        .alcalino-terroso { background-color: #00a508; }
+        .transicao { background-color: #03a52c; }
+        .pos-transicao { background-color: #60b84a; }
+        .semimetal { background-color: #1c6629; }
+        .halogenio { background-color: #78dd86; }
+        .lantanideo { background-color: #90d67f; }
+        .actinideo { background-color: #8cdaa0; }
+
+
+        .spacer { height: 30px; }
+
+
+       
+        .legenda {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            width: 1170px;
+            padding: 30px;
+            border: 1px solid #ffffff;
+            background-color: #80b0c0;
+        }
+    .legenda-item { display: flex; align-items: center; font-size: 12px; }
+        .cor-box { width: 30px; height: 30px; margin-right: 10px; border: 1px solid #333; }
+tr{font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;}
+h2{color: #000000;}
